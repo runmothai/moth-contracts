@@ -1,0 +1,89 @@
+{
+  "note": "Shared Merkle test vector for MothHolderClaims. Built by contracts/script/merkle-vector.mjs; read by contracts/test/MothHolderClaims.t.sol and the API's tree test. Amounts are USDG micros (6 decimals), as decimal strings.",
+  "leaf": "keccak256(bytes.concat(keccak256(abi.encode(address wallet, uint256 cumulativeMicros))))",
+  "node": "keccak256(abi.encodePacked(min(a, b), max(a, b)))",
+  "layout": "leaves sorted by leaf hash ascending; each level pairs nodes left to right; an odd last node is carried up unchanged; a one-leaf tree's root is the leaf",
+  "root": "0xbdfdfc29dfa8c4a73a664682ba638dde52ca9699a1361e0983db01650c3091cc",
+  "cumulativeTotal": "267340000",
+  "entries": [
+    {
+      "wallet": "0xa11ce00000000000000000000000000000000001",
+      "cumulative": "5000000",
+      "leaf": "0x8146b0b053de44ef99a54ac3bae8168a54b20e764d68cc5145c985ae6257f686",
+      "proof": [
+        "0x26e1e8d7d43da65933b021d9a588912909c59bb222ab2722ee82592facfb5d61",
+        "0xa7620e56a90b65c61abb5c48fae90900038019ba428b8cdc7dde3a46fc5075da"
+      ]
+    },
+    {
+      "wallet": "0xb0b0000000000000000000000000000000000002",
+      "cumulative": "12340000",
+      "leaf": "0x26e1e8d7d43da65933b021d9a588912909c59bb222ab2722ee82592facfb5d61",
+      "proof": [
+        "0x8146b0b053de44ef99a54ac3bae8168a54b20e764d68cc5145c985ae6257f686",
+        "0xa7620e56a90b65c61abb5c48fae90900038019ba428b8cdc7dde3a46fc5075da"
+      ]
+    },
+    {
+      "wallet": "0xca70000000000000000000000000000000000003",
+      "cumulative": "250000000",
+      "leaf": "0xa7620e56a90b65c61abb5c48fae90900038019ba428b8cdc7dde3a46fc5075da",
+      "proof": [
+        "0xd5672196b50fc0627f0b81f9787d9371a38abb957508aebcdca8ed93ccff437d"
+      ]
+    }
+  ],
+  "wide": {
+    "root": "0xc5304f82f61f58acaea793368ab287e3c278f42090883aa13e55eeed9b8c34dc",
+    "entries": [
+      {
+        "wallet": "0xa11ce00000000000000000000000000000000001",
+        "cumulative": "5000000",
+        "leaf": "0x8146b0b053de44ef99a54ac3bae8168a54b20e764d68cc5145c985ae6257f686",
+        "proof": [
+          "0xa7620e56a90b65c61abb5c48fae90900038019ba428b8cdc7dde3a46fc5075da",
+          "0x52f2d22d04f1c61eebfde9967caaaf58bfee10106d40eeccc50c7e802dc19879",
+          "0xd92b1df8f816be5e119050e6be11cda188f5b4d1a34f9a71b9c2732c4eb2549d"
+        ]
+      },
+      {
+        "wallet": "0xb0b0000000000000000000000000000000000002",
+        "cumulative": "12340000",
+        "leaf": "0x26e1e8d7d43da65933b021d9a588912909c59bb222ab2722ee82592facfb5d61",
+        "proof": [
+          "0x1d93c85e657f18d4cf761a9f22c18c7742860d2a8ce4f5d6f66d0cec0f976788",
+          "0xedbb9cf2c08723b59bc9493260e4d9eed589f3f11c54f36ba0c334196577b9e4",
+          "0xd92b1df8f816be5e119050e6be11cda188f5b4d1a34f9a71b9c2732c4eb2549d"
+        ]
+      },
+      {
+        "wallet": "0xca70000000000000000000000000000000000003",
+        "cumulative": "250000000",
+        "leaf": "0xa7620e56a90b65c61abb5c48fae90900038019ba428b8cdc7dde3a46fc5075da",
+        "proof": [
+          "0x8146b0b053de44ef99a54ac3bae8168a54b20e764d68cc5145c985ae6257f686",
+          "0x52f2d22d04f1c61eebfde9967caaaf58bfee10106d40eeccc50c7e802dc19879",
+          "0xd92b1df8f816be5e119050e6be11cda188f5b4d1a34f9a71b9c2732c4eb2549d"
+        ]
+      },
+      {
+        "wallet": "0xd00d000000000000000000000000000000000004",
+        "cumulative": "1",
+        "leaf": "0xd92b1df8f816be5e119050e6be11cda188f5b4d1a34f9a71b9c2732c4eb2549d",
+        "proof": [
+          "0xd843f8ac2ea81f90d3586dc407c6f12429a897881bd14e7702942559db4c2a53"
+        ]
+      },
+      {
+        "wallet": "0xE1F0000000000000000000000000000000000005",
+        "cumulative": "999999999999",
+        "leaf": "0x1d93c85e657f18d4cf761a9f22c18c7742860d2a8ce4f5d6f66d0cec0f976788",
+        "proof": [
+          "0x26e1e8d7d43da65933b021d9a588912909c59bb222ab2722ee82592facfb5d61",
+          "0xedbb9cf2c08723b59bc9493260e4d9eed589f3f11c54f36ba0c334196577b9e4",
+          "0xd92b1df8f816be5e119050e6be11cda188f5b4d1a34f9a71b9c2732c4eb2549d"
+        ]
+      }
+    ]
+  }
+}
