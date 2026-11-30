@@ -2,7 +2,7 @@
 
 The smart contracts behind [Moth](https://runmoth.ai) on Robinhood Chain (chain id 4663). They take payments for credit, split the $MOTH swap tax, move funds between USDG, ETH and $MOTH, and pay out withdrawals in USDG.
 
-Each live contract's file here is its exact source. The table below lists them, and [Check the live code](#check-the-live-code) shows how to confirm it yourself. The withdrawals contract, MothHolderClaims, is published before its deploy; its address is added here once it is live.
+Each live contract's file here is its exact source. The table below lists them, and [Check the live code](#check-the-live-code) shows how to confirm it yourself.
 
 ## Live contracts
 
@@ -16,7 +16,7 @@ Each live contract's file here is its exact source. The table below lists them, 
 | ETH to $MOTH route | `0x522F4434fD7D6F7ccEEbdC528Ec4fCDa6151B6e5` | `vault-and-splitter/src/swappers/PonsTokenBuyer.sol` |
 | Deposit factory | `0xb37AcC1E91E3b94b77c2284151069D680DDa083f` | `deposits/src/DepositFactory.sol` |
 | Deposit forwarder (implementation) | `0x950a24b4911e5D46b4d3eA30E09100Eb75991aE1` | `deposits/src/DepositForwarder.sol` |
-| Withdrawals (MothHolderClaims) | not deployed yet | `vault-and-splitter/src/MothHolderClaims.sol` |
+| Withdrawals (MothHolderClaims) | `0x0ED89A8FB9558f0f9b93D0dB5Dfd68F5d82a22A0` | `vault-and-splitter/src/MothHolderClaims.sol` |
 
 The $MOTH token is `0xB15Cd4C4E42Cdb25fc939815711EA7875F4AA844`. It was created on Pons, so its code is Pons's and is not in this repository. This repository is not an offer of $MOTH or any other token.
 
