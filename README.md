@@ -30,9 +30,11 @@ The $MOTH token is `0xB15Cd4C4E42Cdb25fc939815711EA7875F4AA844`. It was created 
 
 | Share | Today (basis points) | Goes to |
 |---|---|---|
-| Burn | 833 | $MOTH bought on Pons and sent to `0x000000000000000000000000000000000000dEaD` |
-| Holder credit | 2,500 | swapped to USDG and paid to the vault, where it becomes credit for holders |
-| Development | 6,667 | ETH to the development wallet |
+| Burn | 1,667 | $MOTH bought on Pons and sent to `0x000000000000000000000000000000000000dEaD` |
+| Holder credit | 3,333 | swapped to USDG and paid to the vault, where it becomes credit for holders |
+| Development | 5,000 | ETH to the development wallet |
+
+The split changed on 2026-12-01 (The Moth Shift), from 833 / 2,500 / 6,667, with one `setSplit` call in block 127,391,457 (tx `0x27a2a453847b4ea167dae1a84c71b4ce3cc803328d9cd0825410ca3ace89c4f3`). The 3% tax did not change.
 
 Every change to the split, the wallets, the routes or the keeper emits an event. There is no upgrade path, and ETH and $MOTH leave the splitter only through `distribute`.
 
